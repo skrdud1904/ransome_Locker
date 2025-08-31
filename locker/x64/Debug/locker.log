@@ -1,0 +1,6 @@
+﻿  locker.cpp
+C:\Users\skrdu.CHOI\source\repos\locker\locker\locker.cpp(78,6): warning C4273: 'EncryptFileW': dll 연결이 일치하지 않습니다.
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\winbase.h(2623,1):
+      'EncryptFileW'의 이전 정의를 참조하십시오.
+  
+  locker.vcxproj -> C:\Users\skrdu.CHOI\source\repos\locker\x64\Debug\locker.exe
